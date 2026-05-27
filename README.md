@@ -1,5 +1,5 @@
 # Security-Awareness-Portfolio
-**Jeaneille | Cybersecurity Professional | Connecticut**
+**Jeaneille | Cybersecurity Professional | United State**
 
 This repository documents my hands-on Security Awareness Analyst 
 portfolio — built over 8 weeks using real attack data, federal 
